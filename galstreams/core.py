@@ -419,6 +419,7 @@ class MWStreams(dict):
 
     #Create a numeric ID for each track
     self.summary["ID"] = ''
+    self.summary["ID"] = self.summary["ID"].astype(object)  #object dtype: pandas>=3 refuses ints in a str column
     for ii in self.summary.index:
        if self.summary.loc[ii,'On']:
         self.summary.loc[ii,'ID'] = self[ii].ID
@@ -897,12 +898,23 @@ class Track6D:
       #Set up stream's coordinate frame
       if version.parse(gala.__version__)<=version.parse("1.4"):
          self.stream_frame = gc.GreatCircleICRSFrame(pole=self.mid_pole, ra0=self.mid_point.icrs.ra)  
-      else:  
-         self.stream_frame = gc.GreatCircleICRSFrame.from_pole_ra0(
-            pole=self.mid_pole,
-            ra0=self.mid_point.icrs.ra,
-            origin_disambiguate=self.mid_point.icrs
-         )
+      else:
+         try:
+            self.stream_frame = gc.GreatCircleICRSFrame.from_pole_ra0(
+               pole=self.mid_pole,
+               ra0=self.mid_point.icrs.ra,
+               origin_disambiguate=self.mid_point.icrs
+            )
+         except ValueError:
+            #Streams along a meridian have their pole exactly on the equator, where from_pole_ra0 is undefined:
+            #nudge the pole by 1e-6 deg in dec (negligible for the track geometry)
+            pole = self.mid_pole.icrs
+            pole = ac.SkyCoord(ra=pole.ra, dec=pole.dec + 1e-6*u.deg, distance=1.*u.kpc)
+            self.stream_frame = gc.GreatCircleICRSFrame.from_pole_ra0(
+               pole=pole,
+               ra0=self.mid_point.icrs.ra,
+               origin_disambiguate=self.mid_point.icrs
+            )
 
       #Compute and store polygon vertices
       self.poly_sc = self.create_sky_polygon_footprint_from_track(width=1*u.deg)

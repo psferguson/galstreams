@@ -185,3 +185,17 @@ Sutlej-1           -
 Sutlej-2           -
 Sutlej-3           -
 Sutlej-4           -
+NGC1904            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC362             Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC5634            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC5694            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC5824            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC5897            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC6205            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC6218            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC6752            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC6934            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC6981            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+NGC7078            Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+Pal1               Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members
+Pal14              Chen2026_StarStream_Gaia_members;_track=great-circle_fit_(members_PCA_through_GC);_d=host_GC_(Hilker2019);_pm=median_members

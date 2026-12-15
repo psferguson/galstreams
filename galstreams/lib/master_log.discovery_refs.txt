@@ -185,3 +185,7 @@ Isere                   2026              Pelissier2026
 Lot                     2026              Pelissier2026
 Tian24-retro            2024              Tian2024
 Beas                    2026              Shipp2026
+Sutlej-1                2024              Nidever2024
+Sutlej-2                2024              Nidever2024
+Sutlej-3                2024              Nidever2024
+Sutlej-4                2024              Nidever2024
